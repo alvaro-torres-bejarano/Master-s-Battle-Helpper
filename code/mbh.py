@@ -1,4 +1,4 @@
-from PySide6.QtWidgets import QApplication,QLabel,QPushButton,QToolButton,QWidget,QLineEdit,QMainWindow,QListWidget,QDialog,QVBoxLayout,QHBoxLayout,QGridLayout,QSpinBox,QListWidgetItem,QCheckBox
+from PySide6.QtWidgets import QApplication,QLabel,QPushButton,QToolButton,QWidget,QLineEdit,QMainWindow,QListWidget,QDialog,QVBoxLayout,QHBoxLayout,QGridLayout,QSpinBox,QListWidgetItem,QCheckBox,QFileDialog
 import random
 from PySide6.QtGui import QAction, QPixmap, QFont,QPalette, QKeySequence,QIntValidator
 from PySide6.QtCore import Qt, QSize
